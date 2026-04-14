@@ -1,0 +1,16 @@
+project:
+  name: multi-modal-vision-pipeline
+  seed: 42
+
+device:
+  prefer_mps: true
+  mixed_precision: false
+
+data:
+  num_workers: 4
+  pin_memory: false
+  prefetch_factor: 2
+
+training:
+  gradient_clip_norm: 1.0
+  log_every_n_steps: 50

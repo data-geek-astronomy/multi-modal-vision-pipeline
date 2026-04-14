@@ -1,0 +1,11 @@
+defaults:
+  - base
+
+finetune:
+  epochs: 30
+  batch_size: 16
+  lr_backbone: 1e-5
+  lr_heads: 1e-4
+  freeze_backbone_epochs: 5
+  gradient_clip_norm: 0.1
+  checkpoint_dir: checkpoints/finetune

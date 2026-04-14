@@ -1,0 +1,13 @@
+defaults:
+  - base
+
+dann:
+  epochs: 50
+  batch_size: 32
+  lr_feature: 1e-4
+  lr_classifier: 1e-3
+  lr_domain: 1e-3
+  alpha_max: 1.0
+  source_dataset: coco
+  target_dataset: cityscapes
+  checkpoint_dir: checkpoints/dann
